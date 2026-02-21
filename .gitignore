@@ -1,0 +1,5 @@
+stoat/
+backups/
+*.env
+.env.*
+Revolt.toml
